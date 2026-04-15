@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/abordaje-integral-de",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a abordaje-integral-de",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/abordaje-integral-de.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/abordaje-salud-mental-monterrey/"
+    },
+    "homepage": "https://bitcu.co/abordaje-salud-mental-monterrey/"
+}
